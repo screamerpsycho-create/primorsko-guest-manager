@@ -1,0 +1,1 @@
+# primorsko-guest-manager
